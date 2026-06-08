@@ -1,0 +1,30 @@
+---
+title: "hyperspectral_notebook"
+format: html
+editor: visual
+---
+
+# Hyperspectral Notebook
+
+## Goal
+
+I am trying to take the hyperspectral workflow we used in 429, update it, and make it so it runs start to finish in R (if possible). Rumor has it the problem will be RAM, so I may need to look into other ways to manage big data (big_data or arrow).
+
+## Packages
+
+```{r}
+
+library(tidyverse)
+library(terra)
+
+```
+
+## Loading Data
+
+First, lets see what it takes to load in some of this data.
+
+```{r}
+
+# Loads one flight line
+data <- rast("./data/ang20210710t085818rfl/ang20210710t085818_rfl_v2z2a_img")
+```
